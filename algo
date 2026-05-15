@@ -1,0 +1,33 @@
+ALGORITHM AnalysePhrase
+  
+    Var
+    c : character
+    longuere : integer
+    nbMots : integer
+    nbVoyelles : integer
+
+
+    BEGIN
+    longuere = 0
+    nbMots = 1 // Start with 1 to count the first word
+    nbVoyelles = 0
+  
+    Write "Enter a phrase: "
+    Read c
+    wWhile c !=  '.' DO
+    longuere = longuere + 1
+    IF c = ' ' THEN
+        nbMots ← nbMots + 1
+    ENDIF
+    IF c IN ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'] THEN
+        nbVoyelles ← nbVoyelles + 1
+    ENDIF
+    ENDDO
+    analysis.characterCount = longuere
+    analysis.wordCount = nbMots
+    analysis.vowelCount = nbVoyelles
+            ENDIF
+        ENDFOR
+        analysis.vowelCount = vowelCount
+
+    END
