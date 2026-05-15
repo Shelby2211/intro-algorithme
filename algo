@@ -1,7 +1,7 @@
 ALGORITHM AnalysePhrase
   
     Var
-    c : character
+    c : string
     longuere : integer
     nbMots : integer
     nbVoyelles : integer
@@ -22,6 +22,8 @@ ALGORITHM AnalysePhrase
     IF c IN ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'] THEN
         nbVoyelles ← nbVoyelles + 1
     ENDIF
+    longuere = longuere+1
+    UNTIL = '.'
     ENDDO
     analysis.characterCount = longuere
     analysis.wordCount = nbMots
